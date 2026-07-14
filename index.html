@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<meta name="description" content="Software Business Analyst & full-stack developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <div class="nav-logo mono"><span id="nav-name">Portfolio</span><span>.</span></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">/about</a></li>
+        <li><a href="#experience">/experience</a></li>
+        <li><a href="#projects">/projects</a></li>
+        <li><a href="#ba-projects-section">/ba-work</a></li>
+        <li><a href="#education">/education</a></li>
+        <li><a href="#contact">/contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-kicker mono">// portfolio.init()</div>
+        <h1 id="hero-name">Loading…</h1>
+        <div class="hero-role mono">
+          <span id="hero-role-text"></span><span class="cursor">&nbsp;</span>
+        </div>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See the work</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-diagram" id="hero-diagram">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="leader-path" d="M 50 10 C 20 10, 5 5, -5 2" />
+          <path class="leader-path" d="M 88 30 C 100 30, 108 30, 116 30" />
+          <path class="leader-path" d="M 88 72 C 100 78, 108 82, 122 84" />
+          <path class="leader-path" d="M 40 92 C 25 98, 15 100, 5 102" />
+        </svg>
+        <div class="hero-photo-frame" id="hero-photo-frame"></div>
+        <div class="callout c1 mono">role: <span>Business Analyst</span></div>
+        <div class="callout c2 mono">stack: <span>PHP · JS</span></div>
+        <div class="callout c3 mono">base: <span>Dhaka, BD</span></div>
+        <div class="callout c4 mono">status: <span>open to work</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="wrap">
+        <div class="eyebrow">/about</div>
+        <h2>Where analysis meets code</h2>
+        <div class="about-grid">
+          <p class="about-text reveal" id="about-text"></p>
+          <ul class="highlight-list" id="about-highlights"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="eyebrow">/skills</div>
+        <h2>Toolset</h2>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="eyebrow">/experience</div>
+        <h2>Where I've worked</h2>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="eyebrow">/projects</div>
+        <h2>Things I've built</h2>
+        <div class="card-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="ba-projects-section">
+      <div class="wrap">
+        <div class="eyebrow">/ba-work</div>
+        <h2>Projects I've analyzed</h2>
+        <div class="card-grid" id="ba-projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="eyebrow">/education</div>
+        <h2>Academic background</h2>
+        <div class="edu-grid" id="edu-grid"></div>
+        <ul class="achv-list" id="achv-list"></ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="eyebrow">/contact</div>
+        <h2>Let's work together</h2>
+        <div class="contact-panel reveal">
+          <div>
+            <p class="mono" style="color:var(--slate);font-size:0.85rem" id="contact-location"></p>
+          </div>
+          <div class="contact-links" id="contact-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span id="footer-name"></span>
+      <span>© <span id="footer-year"></span> · Built with plain HTML/CSS/JS</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

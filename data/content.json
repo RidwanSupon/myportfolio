@@ -1,0 +1,139 @@
+{
+  "site": {
+    "title": "Ridwanur Rahman Mazumder — Portfolio",
+    "themeColor": "#12172B"
+  },
+  "hero": {
+    "name": "Md. Ridwanur Rahman Mazumder",
+    "roles": ["Software Business Analyst", "Frontend Developer", "Backend Developer"],
+    "tagline": "I read a business the way I read a codebase — then build the bridge between them.",
+    "photo": "assets/images/profile.jpg",
+    "socials": {
+      "github": "https://github.com/",
+      "linkedin": "https://linkedin.com/in/",
+      "email": "ridwansupon@gmail.com",
+      "phone": "+8801871032697"
+    }
+  },
+  "about": {
+    "text": "Computer Science and Engineering graduate with a builder's instinct and an analyst's eye. I currently work as a Software Business Analyst at Appifly BD Ltd, translating client requirements into specs the dev team can ship — while staying hands-on with frontend and backend code myself. Comfortable moving between a requirements document and a pull request.",
+    "highlights": [
+      "Software Business Analyst at Appifly BD Ltd",
+      "Frontend development — confident, production-ready",
+      "Backend development — solid, growing steadily",
+      "Background in Machine Learning & applied AI projects"
+    ]
+  },
+  "skills": {
+    "frontend": ["HTML5", "CSS3", "JavaScript", "Tailwind CSS"],
+    "backend": ["PHP", "MySQL", "Firebase", "REST APIs"],
+    "languages": ["C", "C++", "Java", "Python", "JavaScript"],
+    "aiData": ["Scikit-learn", "TensorFlow", "XGBoost", "LightGBM", "Prompt Engineering"],
+    "tools": ["Git", "GitHub", "XAMPP", "Android Studio", "MS Office"]
+  },
+  "experience": [
+    {
+      "role": "Software Business Analyst",
+      "company": "Appifly BD Ltd",
+      "location": "Dhaka, Bangladesh",
+      "period": "2025 — Present",
+      "points": [
+        "Gather and document client requirements across banking, NGO, MFI and enterprise software projects",
+        "Bridge communication between clients and the development team, writing BRDs and functional specs",
+        "Review delivered features against requirements and support QA/UAT cycles"
+      ]
+    },
+    {
+      "role": "ICT Teacher",
+      "company": "New UCC Academic Coaching Center",
+      "location": "Mirpur-2, Dhaka",
+      "period": "March 2023 — June 2025",
+      "points": [
+        "Taught fundamental computer concepts, programming logic and basic web technologies",
+        "Developed customized lesson plans and study materials to match curriculum needs"
+      ]
+    },
+    {
+      "role": "ICT Teacher",
+      "company": "Proyash Academic & Admission Care",
+      "location": "Mirpur-6, Dhaka",
+      "period": "February 2024 — April 2024",
+      "points": [
+        "Used practical examples and hands-on exercises to simplify complex ICT topics for students"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Credit Card Fraud Detection System",
+      "description": "Stacking ensemble model to catch anomalous credit card transactions, with SMOTE for class imbalance and a meta-learner trained on 5-fold out-of-fold predictions.",
+      "tech": ["Python", "Scikit-learn", "XGBoost", "LightGBM", "Imbalanced-learn", "Pandas"],
+      "repoLink": "#",
+      "image": ""
+    },
+    {
+      "title": "Potato Disease Classification",
+      "description": "Deep learning image classifier that detects potato plant diseases from leaf photos using computer vision techniques.",
+      "tech": ["Python", "TensorFlow"],
+      "repoLink": "#",
+      "image": ""
+    },
+    {
+      "title": "Course Academy",
+      "description": "Full-stack educational platform with user authentication and course management, demonstrating client-server architecture end to end.",
+      "tech": ["HTML", "Tailwind CSS", "JavaScript", "PHP", "MySQL"],
+      "repoLink": "#",
+      "image": ""
+    },
+    {
+      "title": "Blood Bank Management System",
+      "description": "Donor registration, blood stock tracking and exchange-request handling backed by a PHP/MySQL data layer.",
+      "tech": ["PHP", "MySQL"],
+      "repoLink": "#",
+      "image": ""
+    }
+  ],
+  "baProjects": [
+    {
+      "title": "Sample Client Project — edit me in admin",
+      "domain": "e.g. Banking / NGO / Fintech",
+      "period": "2025",
+      "overview": "Replace this with a short, confidentiality-safe overview of a project you supported as Business Analyst: the business problem, what you delivered (BRD, specs, UAT), and the outcome. Avoid client-confidential details unless you have permission to share them.",
+      "screenshots": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Computer Science and Engineering",
+      "institute": "Bangladesh University of Business and Technology (BUBT)",
+      "location": "Dhaka, Bangladesh",
+      "period": "2022 — 2025",
+      "detail": "CGPA: 3.50 / 4.00 · Data Mining, AI, Database Management Systems, Computer Networks, Discrete Mathematics, OOP"
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC), Science",
+      "institute": "IBN Taimiya School and College",
+      "location": "Cumilla, Bangladesh",
+      "period": "2019",
+      "detail": "GPA: 3.50 / 5.00"
+    },
+    {
+      "degree": "Secondary School Certificate (SSC), Science",
+      "institute": "IBN Taimiya School and College",
+      "location": "Cumilla, Bangladesh",
+      "period": "2017",
+      "detail": "GPA: 4.77 / 5.00"
+    }
+  ],
+  "achievements": [
+    "Active participant in inter-university coding contests (Python & C++)",
+    "Band member — Hypnotix"
+  ],
+  "contact": {
+    "email": "ridwansupon@gmail.com",
+    "phone": "+8801871032697",
+    "linkedin": "https://linkedin.com/in/",
+    "github": "https://github.com/",
+    "location": "Dhaka, Bangladesh"
+  }
+}

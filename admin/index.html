@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Portfolio CMS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- ===================== LOGIN ===================== -->
+  <div class="login-screen" id="login-screen">
+    <div class="login-card">
+      <h1>Portfolio CMS</h1>
+      <p class="sub">Connect to your GitHub repo to edit live content.</p>
+
+      <div class="token-note">
+        Use a <strong>fine-grained Personal Access Token</strong> scoped to only
+        this repository, with <strong>Contents: Read and write</strong> permission.
+        The token is kept only in this browser tab's session storage — it is
+        never committed to the repo.
+        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create one →</a>
+      </div>
+
+      <form id="login-form">
+        <div class="field">
+          <label for="f-owner">GitHub username / org</label>
+          <input id="f-owner" type="text" placeholder="e.g. ridwan-dev" required>
+        </div>
+        <div class="field">
+          <label for="f-repo">Repository name</label>
+          <input id="f-repo" type="text" placeholder="e.g. portfolio" required>
+        </div>
+        <div class="field">
+          <label for="f-branch">Branch</label>
+          <input id="f-branch" type="text" placeholder="main" value="main">
+        </div>
+        <div class="field">
+          <label for="f-token">Personal Access Token</label>
+          <input id="f-token" type="password" placeholder="github_pat_..." required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center" id="connect-btn">Connect</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== APP ===================== -->
+  <div class="admin-shell" id="admin-shell" style="display:none">
+    <aside class="admin-sidebar">
+      <div class="admin-brand mono">portfolio<span style="color:var(--cyan)">.cms</span></div>
+      <nav id="tabs">
+        <button class="tab-btn active" data-tab="hero">Hero</button>
+        <button class="tab-btn" data-tab="about">About</button>
+        <button class="tab-btn" data-tab="skills">Skills</button>
+        <button class="tab-btn" data-tab="experience">Experience</button>
+        <button class="tab-btn" data-tab="projects">Projects</button>
+        <button class="tab-btn" data-tab="ba">BA Work</button>
+        <button class="tab-btn" data-tab="education">Education</button>
+        <button class="tab-btn" data-tab="achievements">Achievements</button>
+        <button class="tab-btn" data-tab="contact">Contact</button>
+      </nav>
+      <div class="sidebar-foot">
+        <button class="btn btn-ghost" style="width:100%; justify-content:center; font-size:0.82rem" id="logout-btn">Disconnect</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <h2 id="panel-title">Hero</h2>
+        <button class="btn btn-primary" id="save-btn">Save &amp; publish</button>
+      </div>
+
+      <section class="panel active" data-panel="hero" id="panel-hero"></section>
+      <section class="panel" data-panel="about" id="panel-about"></section>
+      <section class="panel" data-panel="skills" id="panel-skills"></section>
+      <section class="panel" data-panel="experience" id="panel-experience"></section>
+      <section class="panel" data-panel="projects" id="panel-projects"></section>
+      <section class="panel" data-panel="ba" id="panel-ba"></section>
+      <section class="panel" data-panel="education" id="panel-education"></section>
+      <section class="panel" data-panel="achievements" id="panel-achievements"></section>
+      <section class="panel" data-panel="contact" id="panel-contact"></section>
+    </main>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="../assets/js/github-api.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>
